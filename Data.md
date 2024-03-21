@@ -16,7 +16,7 @@ The raw data consists of three files:
 | 01PLANT.Bluebell       | 0   | 0   | 0   | 0   | 0  | 8   | 0   | 0  | 0   | 0   | 0  | 16  |
 
 
-* "Data/nore2.csv": this file contains information on the interaction between species, and abundances (scaled up to the area of transect) of the upper trophic group in each habitat and month. The file format:
+* "Data/nore2.csv": this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
 
 | lower                  | upper                      | fortotals | habitat | round |
 |------------------------|----------------------------|-----------|---------|-------|
@@ -24,3 +24,5 @@ The raw data consists of three files:
 | 01PLANT.Charlock       | 02FV.Andrena dorsata       | 747.57433 | C       | 13    |
 | 01PLANT.Sow-thistle sp | 02FV.Sphaerophoria scripta | 747.57433 | C       | 16    |
 | 01PLANT.Sow-thistle sp | 02FV.Helophilus pendulus   | 747.57433 | C       | 16    |
+
+
