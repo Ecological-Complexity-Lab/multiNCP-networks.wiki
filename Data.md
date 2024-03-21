@@ -25,4 +25,21 @@ The raw data consists of three files:
 | 01PLANT.Sow-thistle sp | 02FV.Sphaerophoria scripta | 747.57433 | C       | 16    |
 | 01PLANT.Sow-thistle sp | 02FV.Helophilus pendulus   | 747.57433 | C       | 16    |
 
+* "Data/service_edgelist.csv": this file contains information on the potential direct ecosystem (dis)services provided by species. The file format:
+
+| lower                    | upper           | weight |
+|--------------------------|-----------------|--------|
+| 01PLANT.zCROP Barley     | Crop production | 1      |
+| 01PLANT.zCROP Lucerne    | Crop production | 1      |
+| 01PLANT.zCROP Oat spring | Crop production | 1      |
+| 01PLANT.zCROP Oat winter | Crop production | 1      |
+| 01PLANT.zCROP Triticale  | Crop production | 1      |
+| 01PLANT.zCROP Wheat      | Crop production | 1      |
+| 02FV.Agriotes pallidulus | Pollination     | 1      |
+| 02FV.Alysiinae sp        | Pollination     | 1      |
+| 02FV.Anapausis soluta    | Pollination     | 1      |
+| 02FV.Anaspis maculata    | Pollination     | 1      |
+| 02FV.Anaspis pulicaria   | Pollination     | 1      |
+| 02FV.Andrena dorsata     | Pollination     | 1      |
+| 02FV.Andrena minutula    | Pollination     | 1      |
 
