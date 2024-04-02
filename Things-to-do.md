@@ -1,7 +1,5 @@
-To do (soon):
-- Analysis of change ES provision using beta and each E(D)S as dot. 
+To do (soon): 
 
-- Add tables of each model, together with the AIC
 
 - Prepare story (including + and - indirect effect). change the name of indirect effect
 
