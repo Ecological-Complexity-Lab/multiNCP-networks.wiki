@@ -38,6 +38,11 @@ sp_lost_NH <- Norwood_farm$state_nodes %>% select(layer_name,node_id) %>%
   filter(layer_name == "NH") %>% #species in the original habitats
   filter(!node_id %in%sp_NH$node_id)
 
+#Rbind everything and use this code
+%>% 
+                left_join(Norwood_farm$nodes[,c(1,3)], by ="node_id") %>% #add information of taxon
+                group_by(layer_name,taxon) %>% summarise(Number = n())
+
 ------------------
 
 Raw data:
