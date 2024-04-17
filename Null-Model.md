@@ -12,6 +12,6 @@ We want to test if the results are related to the identity of species we remove 
 
 
 
-CHECK FOR FUNCTION WHEN SUMMING ABUNDANCES 
+To analyze the data, we will run the same model for each iteration. Then, we will compare if the coefficient of the observed network is within the null distribution of the coefficient. Do it also for each combination (e.g., E-SE)
 
 
