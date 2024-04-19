@@ -5,7 +5,7 @@
 
 2) Text if the proportion of indirect effects on ES is retained across land use change. prop ~ management + services_to, family=beta_family(link="logit") 
 
-3) Text if the amount of direct ES changes across land use changes. We did management:services + (1|node_id) for CP but we could run it for PP and also services were not significant. ratio_change ~ management:services + (1|node_id),family = Gamma(link = "log")
+3) Text if the amount of direct ES changes across land use changes. We did management:services + (1|node_id) for CP but we could run it for PP (management + (1|services) + (1|node_id) and also services were not significant. ratio_change ~ management:services + (1|node_id),family = Gamma(link = "log")
 
 
 
