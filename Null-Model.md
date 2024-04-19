@@ -12,7 +12,7 @@ We want to test if the results are related to the identity of species we remove 
 
 
 
-To analyze the data, we will run the same model for each iteration. Then, we will compare the F-statistics of the management fixed factor in the observed network to the distribution of F-statistics generated using the simulated network. This will allow us to test if the fixed factor (management) changed according to the identity of species that went extinct in the land use change. Do it also for each combination (e.g., E-SE)
+To analyze the data, we will run the same model for each iteration. Then, we will compare the F-statistics of the management fixed factor in the observed network to the distribution of F-statistics generated using the simulated network. This will allow us to test if the fixed factor (management) changed according to the identity of species that went extinct in the land use change. Do it also for each combination (e.g., E-SE). Tested with a two tailed t test
 
 
  * Next steps: I am doing the interaction now.. but is it the correct way to test it?
