@@ -1,7 +1,12 @@
 ------------------
-General:
+Create a new management scenario where we remove the weeds from the intensive management.
 
-- replace "diversity" with the proportion of paths connecting species to species that provide ES (and the equation)
+Replace "management scenario" with "habitat conversion".
+
+Replace circles in the null model's boxes with triangles (and change the colors of some ES).
+
+Decide where we would like to submit the paper (Nature sustainability or Nature Ecology and Evolution) and read more papers.
+
 ------------------
 
 Raw data:
