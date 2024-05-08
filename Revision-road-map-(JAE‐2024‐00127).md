@@ -39,3 +39,44 @@ Considering that this manuscript extends beyond methodological aspects, the disc
 
 Through an innovative approach, the authors present very interesting results that will certainly be an important contribution to the field. They showed that the turnover in pollinators and plants due to the distance among oceanic islands has profound impacts on plant-pollinator network structure. However, the article has important issues that need to be addressed before it is fit to be published. Generally, the method descriptions need to be improved, especially the field sampling description and the statistical analysis, and some of the methods used need to be changed. In that regard, the authors present excessive hypothesis tests with a myriad of p-values kinds, sometimes with opposing meanings, making the interpretation of the results very convoluted. In some instances, they practically ignore some of the p-values to draw conclusions based on differences that were not tested. **The main problems are the test of the relationships of the shuffled data with the distance, and the use of the difference in R² as the benchmark to test the difference between the observed data and the null models**. I argue that testing the effect of the distance in the shuffled data does not help to answer their questions, and by doing so and presenting the results it only confuses authors and the reader. **They only need to get the fitted parameters, to use as null models for the relationship between the observed data and the distance**. Furthermore, this comparison should not be done over the differences in R², since this statistic measures the variance of the data, not the effect size. By using R² the authors essentially showed that the different kinds of shuffling produce more or less variation in the data, which has nothing to do with their objectives. **Thus, I suggest using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.** Therefore, my suggestion is major revisions. Attached you will find the reviewed document with specific comments on the text.
 
+Comments in the file:
+
+Line 119-120: Ok, however, a minimal description of the collection sites, such as the vegetation that was sampled, the size and conformation of sampling sites,  the equipment used for sampling, how many collectors and if there were more than one how the ability difference among them was balanced.
+
+**RE:** Check if the information is available in the original ms and add some of it in this section. Ask Jordano for the rest of the information(?.
+
+Line 124-125: Refers to “Therefore, we aggregated data from  adjacent sites within an island (including the four sites in Tenerife, which were considered as two different islands (Tr.jelsgaard et al., 2013, 2015))” This is not clear. This sentence implies that the four sampling sites in Tenerife were considered as two islands, however, the results show it as one island. Please indicate the coordinates of the sampling sites and the aggregation in the supplementary material.
+
+
+**RE:** Rephrase to improve clarify and add coordinates in the supplementary material.
+
+Line 198-199:  “This null model changes species labels and interlayer structure but not the intralayer structure”. This is not clear. Will the exchanged species maintain the interactions of the species they are replacing in the network?
+Please, clarify that in the text also.
+
+**RE:** Yes, the exchanged species maintain the interaction of the species they are replacing in the network. We now added it in the text.
+
+
+_Line 224-245:_ This set of hypothesis tests needs to be differentiated from the main one. In the way that it is explained through your paper, it is hard for the reader to follow. Especially because of the interpretation of the results, e.i. If the relationship between the shuffled data and the distance is not significant, and the difference between the observed and the null model is significant the mechanism "X" is true.
+
+This is a convoluted way to test and present the results, and I encourage you to review this and find a way to simplify the reasoning.
+
+I think you do not need to test the relationship between the shuffled data and the distance. You only need the null model parameter for comparison with the observed data.
+
+More importantly, you should test the difference between the slopes, not the R². The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
+_Line 249:_ You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
+
+You do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
+
+I strongly suggest eliminating all the hypothesis testing of distance over the shuffled data. If there is something crucial to be shown in that regard, you need to do it separately from the comparison between the observed and the null model.
+
+_Line 261-262:_ What is the meaning of this comparison...
+You should only be asking the question: "Is the slope parameter observed significantly different from the null model?"
+All the additional hypothesis testing just adds confusion.
+
+_Line 266-269:_ So, you made a bunch of hypothesis testing to ignore these results and draw a conclusion based on the slope difference to which you do not present a p-value? This goes to show that the only result that matters for your study is the difference in the slope from the empirical data to the null models. You should test these hypotheses, and not the others.
+
+_Fig. 4:_ The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
+
+
+**RE:** I think we can answer all _these comments _by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.
