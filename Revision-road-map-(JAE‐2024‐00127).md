@@ -64,6 +64,7 @@ I think you do not need to test the relationship between the shuffled data and t
 
 More importantly, you should test the difference between the slopes, not the R². The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
+---
 _Line 249:_ You are creating a mess for the readers by uneceçarely presenting two kinds of p-values with inverted meanings.
 
 You do not need to present a p-value for the null model. Only the p-value of the comparison between the null model and the empirical result is necessary.
@@ -78,5 +79,10 @@ _Line 266-269:_ So, you made a bunch of hypothesis testing to ignore these resul
 
 _Fig. 4:_ The R² denotes variation, not effect size. You are showing that the different kinds of shuffling produce more or less variation in the data. Is that what matters to ensure your questions?
 
+**RE:** I think we can answer all _these comments_ by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.
 
-**RE:** I think we can answer all _these comments _by doing what the reviewer suggested. In summary, the reviewer suggests removing the tests in which we assess the relationship between the shuffled data and the distance for each null model. Also, he suggests using the difference in slope rather than R² to compare the observed relationship between modularity and distance with the null models.
+---
+
+Table 2: Standardized parameters would be more meaningful. You can obtain those by fitting the models with scaled variables in the table. You can leave the raw values to the plots.
+
+**RE:** Agree. Even if we are using the same predictor variable (distance) in all the models, standardizing it will increase consistency in comparison of the model performance across different datasets or subsets of data.
