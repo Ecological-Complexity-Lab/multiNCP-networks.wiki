@@ -19,9 +19,6 @@ Sites with significant differences among them can obscure important patterns. Th
 2) Mixed effects: by considering sites within islands, they have mixed effects between distance and connectivity (e.g., fragmentation between sites within islands).
 
 
-Our island-level approach allows us to test the effect of distance on the community structure because:
-
-*remove
 
 
 Additionally, the sampling effort for the pollination networks used in the study was very low, with only 2 days of sampling at each site. This likely led to significant underestimation of the interlinks between layers (islands), as many species, especially pollinators, may have gone unnoticed during sampling. In essence, I question to what extent a poorly resolved network could influence modular dissimilarity and interlayer link weights. A discussion on this topic would have been highly beneficial.
