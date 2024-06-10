@@ -1,5 +1,5 @@
 ------------------
-Create a new management scenario where we remove the weeds from the intensive management.
+New management scenario (IM): we remove the weeds from the intensive management. Ask shai about the abundances...
 
 Decide where we would like to submit the paper (Nature Sustainability or Nature Ecology and Evolution) and read more papers.
 
