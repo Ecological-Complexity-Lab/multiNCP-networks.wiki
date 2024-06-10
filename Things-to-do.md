@@ -1,10 +1,10 @@
 ------------------
 
-To do in the manuscript:
+# To do in the manuscript:
 
 - New management scenario (IM): we remove the weeds from the intensive management. Ask shai about the abundances...
 
-- Change output models if we include the last scenario.
+- Change output models if we include the last scenario (model change in the amount CP because interaction did not converge)
 
 - Add a graph showing the proportion of trophic groups before and after land conversion (I think I have it).
 
