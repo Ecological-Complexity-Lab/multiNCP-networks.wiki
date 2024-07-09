@@ -8,6 +8,11 @@
 
 - Add a graph showing the proportion of trophic groups before and after land conversion (I think I have it).
 
+
+# To consider in the manuscript:
+
+- Birds were assigned to provide crop damage according to the literature (they are not interacting with crops in our system, that's why they went extinct in the last scenario.
+
 --------------------
 Decide where we would like to submit the paper (Nature Sustainability or Nature Ecology and Evolution) and read more papers.
 
