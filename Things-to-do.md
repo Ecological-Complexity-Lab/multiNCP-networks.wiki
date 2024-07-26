@@ -2,16 +2,14 @@
 
 # To do in the manuscript:
 
+- Change the estimation of the amount of ESs.
 
 
-- Change output models if we include the last scenario (model change in the amount CP because interaction did not converge.
+# To do in the analysis:
 
-- Add a graph showing the proportion of trophic groups before and after land conversion (I think I have it).
+- Once Shai approves the new classification. Apply everything to the Null.
 
-
-# To consider in the manuscript:
-
-- Birds were assigned to provide crop damage according to the literature (they are not interacting with crops in our system, that's why they went extinct in the last scenario.
+- Indirect role of species. Try to plot the mean across trophic groups.
 
 --------------------
 Decide where we would like to submit the paper (Nature Sustainability or Nature Ecology and Evolution) and read more papers.
