@@ -4,7 +4,7 @@
 
 - Change the estimation of the amount of ESs.
 
-- Update the table of the models.
+- Update the table of the models (the file is updated in the desktop).
 
 
 # To do in the analysis:
