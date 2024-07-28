@@ -9,7 +9,9 @@
 
 # To do in the analysis:
 
-- Once Shai approves the new classification. Apply everything to the Null.
+- Try to do an allometry scaling according to the trophic group (check google docs; first without log)
+
+
 
 - Indirect role of species. Try to plot the mean across trophic groups.
 
