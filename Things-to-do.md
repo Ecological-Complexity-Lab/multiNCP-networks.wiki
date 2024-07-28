@@ -9,7 +9,7 @@
 
 # To do in the analysis:
 
-- Try to do an allometry scaling according to the trophic group (check google docs; first without log)
+- Try to do an allometry scaling according to the trophic group (check google docs (already did it but we dont have all the information); with log makes more sense).
 
 
 
