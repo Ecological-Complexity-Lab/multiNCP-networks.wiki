@@ -5,13 +5,13 @@ Raw data:
 
 - change services_edgelist for the file: phy_node_atr_tax_es. explain how we assign ES (pest, etc..)
 
-Manuscript (Darren's comments):
+Manuscript (Darren's comments): Also check Darren's email!
 
 - area of food production? Rs: Is he referring to the area transformed to duplicate the food production? I think it's not necessary.
 
 - Make it clear what each of the nodes represent. Rs: I reffers to the black and dotted-green arrow.
 
-- We could say this is a 'classical' dataset and point to a number of high-profile studies that have used it. Rs: copied..
+- We could say this is a 'classical' dataset and point to a number of high-profile studies that have used it. Rs: copied.. (See Darren's email).
 
 - 12. We should say later in the paragraph why 2 were dropped.merged etc. Rs: Is it better to do it in the methods? I think it's too specific to include it.
 
