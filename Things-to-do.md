@@ -14,8 +14,6 @@ Manuscript (Darren's comments): Also check Darren's email!
 - 12. We should say later in the paragraph why 2 were dropped.merged etc. Rs: Is it better to do it in the methods? I think it's too specific to include it.
 
 
-- I wonder here or in the Introduction we should point to Evans et al. 2013 EL paper that modelled habitat loss and how this paper differs. Rs: Let's put a sentence in the intro or here about it.
-
 - Would a changes physical maps of the farm layout also help? Rs: Create the map of extensive, moderate and intensive non-organic and put in the figure.
 
 - Add a sentence that we did not specifically quantify impacts on crop yield, thus our study is about potential ES. Rs: Add the sentence.
