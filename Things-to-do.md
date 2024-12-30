@@ -9,3 +9,6 @@ Raw data:
 - Clean code branch:
 
 Done: biomass
+
+
+Put: Biomass, abundance and multilayer object as "formatting data folder"
