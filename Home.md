@@ -25,6 +25,6 @@ In this file, we organize the information into a multilayer object. This allows 
 
 ***
 ## 3. Biomass
-# In this file, we assign biomass to species using databases and literature.
+In this file, we assign biomass to species using databases and literature.
 
 ***
