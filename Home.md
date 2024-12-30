@@ -14,10 +14,15 @@ This file of the code contains functions used in more than one analysis.
 * Before every function there is an explanation of the intention of the function or what it calculates.  
 
 
-# R (pipeline):
-## 1. Clean_abundances
+# R (Data Processing):
+All these files are involved in data cleaning and processing required for the main analysis. 
+
+## 1. Abundances
+In this file, we estimate species abundances and generate species and interaction lists from raw data.
 ***
-## 2. biomass
+## 2. Multi_object
+In this file, we organize the information in a multilayer object. This allow us to organizes information such as the node list for each habitat, the edge list, and the attributes of nodes within each habitat.
+
 ***
 ## 3. Multilayer
 This file turns the data into a multilayer object to organize the information, such as node list, edge list, and nodes' attributes per habitat. We **do not analyze** the network as multilayer.
