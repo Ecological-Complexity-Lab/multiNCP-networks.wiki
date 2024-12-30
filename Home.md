@@ -29,7 +29,9 @@ In this file, we estimate species abundances and generate species and interactio
 
 ### Outputs
 'Data/species_abundances.csv': the species' abundance per habitat.
+
 'Data/elist_nore.csv': the list of interactions between species in each habitat.
+
 'Data/nodes.csv': the list of species in the farm.
 
 ***
