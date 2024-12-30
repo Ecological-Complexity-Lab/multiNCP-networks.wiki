@@ -23,8 +23,8 @@ All these files are involved in data cleaning and processing required for the ma
 In this file, we estimate species abundances and generate species and interaction lists from raw data.
 
 ### Inputs
-"Raw_data/PLANT_HABITAT3.csv": 
-"Raw_data/nore2.csv": 
+"Raw_data/PLANT_HABITAT3.csv": this file contains information on plant abundances in each habitat. See more information in 'Data' section.
+"Raw_data/nore2.csv": this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). See more information in 'Data' section.
 
 ### Outputs
 "Data/species_abundances.csv": the species' abundance per habitat.
