@@ -16,10 +16,7 @@ This portion of the code contains functions used in more than one analysis.
 
 # R (pipeline):
 ## Multilayer
-This code turns the data into a multilayer object to organize the information, such as node list, edge list and nodes' attributes per habitat. We **do not analyze** the network as multilayer.
+This code turns the data into a multilayer object to organize the information, such as node list, edge list, and nodes' attributes per habitat. We **do not analyze** the network as multilayer.
 
-* Gets an interactions csv organized by Noa Fridman based on the interactions recorded and documented in the original research. Also gets a csv of the distance between islands (layers). 
-* Creates interlayer and intralayer edges data and normalizes the weights between 0 and 1.
-* Interlayers and intralayers edges, nodes, and layers are combined into a multilayer network.
-* Modularity analysis is conducted. It also contains basic exploratory analysis regarding modules such as the number of shared modules between islands.
-* Tests distance decay in module composition in the empirical network.
+
+***
