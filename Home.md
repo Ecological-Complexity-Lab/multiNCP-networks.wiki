@@ -9,7 +9,7 @@ Feeding an increasing human population while preventing biodiversity loss is a m
 
 # R (utility):
 ## functions
-This portion of the code contains functions used in more than one analysis. 
+This file of the code contains functions used in more than one analysis. 
 * The functions are organized by their main goal.
 * Before every function there is an explanation of the intention of the function or what it calculates.  
 
