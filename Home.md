@@ -15,8 +15,12 @@ This file of the code contains functions used in more than one analysis.
 
 
 # R (pipeline):
-## Multilayer
-This code turns the data into a multilayer object to organize the information, such as node list, edge list, and nodes' attributes per habitat. We **do not analyze** the network as multilayer.
+## 1. Clean_abundances
+***
+## 2. biomass
+***
+## 3. Multilayer
+This file turns the data into a multilayer object to organize the information, such as node list, edge list, and nodes' attributes per habitat. We **do not analyze** the network as multilayer.
 
 
 ***
