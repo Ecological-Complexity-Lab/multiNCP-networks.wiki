@@ -11,4 +11,6 @@ Raw data:
 Done: biomass
 
 
-Put: Biomass, abundance and multilayer object as "formatting data folder"
+Put: Biomass, abundance and multilayer object as "Data processing". Explain each file with the input and output.
+
+Put raw data folder
