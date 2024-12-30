@@ -18,7 +18,19 @@ This file of the code contains functions used in more than one analysis.
 All these files are involved in data cleaning and processing required for the main analysis. 
 
 ## 1. Abundances
+
+### Description
 In this file, we estimate species abundances and generate species and interaction lists from raw data.
+
+### Inputs
+"Raw_data/PLANT_HABITAT3.csv": 
+"Raw_data/nore2.csv": 
+
+### Outputs
+"Data/species_abundances.csv": the species' abundance per habitat.
+"Data/elist_nore.csv": the list of interactions between species in each habitat.
+"Data/nodes.csv": the list of species in the farm.
+
 ***
 ## 2. Multi_object
 In this file, we organize the information into a multilayer object. This allows us to structure data such as the node list for each habitat, the edge list, and the attributes of nodes within each habitat.
