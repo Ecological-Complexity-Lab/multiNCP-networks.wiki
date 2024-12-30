@@ -13,4 +13,4 @@ Done: biomass
 
 Put: Biomass, abundance and multilayer object as "Data processing". Explain each file with the input and output.
 
-Put raw data folder
+See if I should remove weight
