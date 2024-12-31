@@ -43,13 +43,13 @@ In this file, we organize the information into a multilayer object. This allows 
 
 `Data/nodes.csv`: the processed data output from 1_Abundances.r script
 
-`Data/Raw_data/nore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). See more information in 'Data' section.
+`Data/Raw_data/service_edgelist.csv`: this file contains raw information on the potential ecosystem (dis)services provided by species. See more information in 'Data' section.
 
 ### Outputs
-'Data/species_abundances.csv': the species' abundance per habitat.
+'Data/Norwood_farm.RData': This multilayer file includes the following: a list of species in the farm with their attributes ('nodes'), a list of habitats ('layers'), a list of interactions between species in each habitat ('extended' and 'extended_id'), and a list of species in each habitat ('state_nodes').
 
 ***
-## 3. Biomass
+## 3_Biomass.r
 In this file, we assign biomass to species using databases and literature.
 
 
