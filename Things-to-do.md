@@ -8,9 +8,12 @@ Raw data:
 
 - Clean code branch:
 
-Done: biomass
+Done: Abunandce, biomass, multi_object.
 
+To do: empirical (maybe remove), simulation, null model, short path, graphs.
 
-Put: Biomass, abundance and multilayer object as "Data processing". Explain each file with the input and output.
+Think about: 
 
-See if I should remove weight
+- Intermediate files (e.g., pollinators). Don't specify them in the wiki but in the script.
+
+- See if I should remove weight?
