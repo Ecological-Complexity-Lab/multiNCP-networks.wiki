@@ -30,9 +30,9 @@ In this file, we estimate species abundances and generate species and interactio
 ### Outputs
 `Data/species_abundances.csv`: the species' abundance per habitat.
 
-`Data/elist_nore.csv`: the list of interactions between species in each habitat.
+`Data/elist_nore.csv`: a list of interactions between species in each habitat.
 
-`Data/nodes.csv`: the list of species in the farm.
+`Data/nodes.csv`: a list of species in the farm.
 
 ***
 ## 2_Multi_object.r
@@ -50,14 +50,14 @@ In this file, we organize the information into a multilayer object. This allows 
 
 ***
 ## 3_Biomass.r
-In this file, we assign biomass to species using databases and literature. List of databases and literature used is detailed in the Appendix S1.
+In this file, we assign biomass to species using information from databases and literature. The list of databases and references is detailed in Appendix S1.
 
 ### Inputs
 `Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
 
 
 ### Outputs
-`Data/biomass.csv`: 
+`Data/biomass.csv`: a list of species in the farm along with their biomass.
 
 
 ***
