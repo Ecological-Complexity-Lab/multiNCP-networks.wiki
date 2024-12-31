@@ -16,7 +16,7 @@ The raw data consists of three files:
 | 01PLANT.Bluebell       | 0   | 0   | 0   | 0   | 0  | 8   | 0   | 0  | 0   | 0   | 0  | 16  |
 
 
-* `Data/Raw_datanore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
+* `Data/Raw_data/nore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
 
 | lower                  | upper                      | fortotals | habitat | round |
 |------------------------|----------------------------|-----------|---------|-------|
