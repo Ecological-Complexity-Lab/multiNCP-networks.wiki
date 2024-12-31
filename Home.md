@@ -17,29 +17,41 @@ This file of the code contains functions used in more than one analysis.
 # R (Data Processing):
 All these files are involved in data cleaning and processing required for the main analysis. 
 
-## 1. Abundances
+## 1_Abundances.r
 
 ### Description
 In this file, we estimate species abundances and generate species and interaction lists from raw data.
 
 ### Inputs
-'Raw_data/PLANT_HABITAT3.csv': this file contains information on plant abundances in each habitat. See more information in 'Data' section.
+`Data/Raw_data/PLANT_HABITAT3.csv`: this file contains information on plant abundances in each habitat. See more information in 'Data' section.
 
-'Raw_data/nore2.csv': this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). See more information in 'Data' section.
+`Data/Raw_data/nore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). See more information in 'Data' section.
+
+### Outputs
+`Data/species_abundances.csv`: the species' abundance per habitat.
+
+`Data/elist_nore.csv`: the list of interactions between species in each habitat.
+
+`Data/nodes.csv`: the list of species in the farm.
+
+***
+## 2_Multi_object.r
+In this file, we organize the information into a multilayer object. This allows us to structure data such as the node list for each habitat, the edge list, and the attributes of nodes within each habitat.
+
+### Inputs
+`Data/elist_nore.csv`: the processed data output from 1_Abundances.r script
+
+`Data/nodes.csv`: the processed data output from 1_Abundances.r script
+
+`Data/Raw_data/nore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). See more information in 'Data' section.
 
 ### Outputs
 'Data/species_abundances.csv': the species' abundance per habitat.
 
-'Data/elist_nore.csv': the list of interactions between species in each habitat.
-
-'Data/nodes.csv': the list of species in the farm.
-
-***
-## 2. Multi_object
-In this file, we organize the information into a multilayer object. This allows us to structure data such as the node list for each habitat, the edge list, and the attributes of nodes within each habitat.
-
 ***
 ## 3. Biomass
 In this file, we assign biomass to species using databases and literature.
+
+
 
 ***
