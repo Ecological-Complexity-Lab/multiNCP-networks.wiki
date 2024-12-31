@@ -46,7 +46,7 @@ In this file, we organize the information into a multilayer object. This allows 
 `Data/Raw_data/service_edgelist.csv`: this file contains raw information on the potential ecosystem (dis)services provided by species. See more information in 'Data' section.
 
 ### Outputs
-'Data/Norwood_farm.RData': This multilayer file includes the following: a list of species in the farm with their attributes ('nodes'), a list of habitats ('layers'), a list of interactions between species in each habitat ('extended' and 'extended_id'), and a list of species in each habitat ('state_nodes').
+`Data/Norwood_farm.RData`: This multilayer file includes the following: a list of species in the farm with their attributes ('nodes'), a list of habitats ('layers'), a list of interactions between species in each habitat ('extended' and 'extended_id'), and a list of species in each habitat ('state_nodes').
 
 ***
 ## 3_Biomass.r
