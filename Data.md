@@ -25,7 +25,7 @@ The raw data consists of three files:
 | 01PLANT.Sow-thistle sp | 02FV.Sphaerophoria scripta | 747.57433 | C       | 16    |
 | 01PLANT.Sow-thistle sp | 02FV.Helophilus pendulus   | 747.57433 | C       | 16    |
 
-* "Data/service_edgelist.csv": this file contains information on the potential direct ecosystem (dis)services provided by species. The file format:
+* "Data/service_edgelist.csv": this file contains unprocessed information on the potential ecosystem (dis)services provided by species. The file format:
 
 | lower                    | upper           | weight |
 |--------------------------|-----------------|--------|
