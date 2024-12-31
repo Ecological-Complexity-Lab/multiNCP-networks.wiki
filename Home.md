@@ -39,9 +39,9 @@ In this file, we estimate species abundances and generate species and interactio
 In this file, we organize the information into a multilayer object. This allows us to structure data such as the node list for each habitat, the edge list, and the attributes of nodes within each habitat.
 
 ### Inputs
-`Data/elist_nore.csv`: the processed data output from 1_Abundances.r script
+`Data/elist_nore.csv`: the processed data output from 1_Abundances.r script.
 
-`Data/nodes.csv`: the processed data output from 1_Abundances.r script
+`Data/nodes.csv`: the processed data output from 1_Abundances.r script.
 
 `Data/Raw_data/service_edgelist.csv`: this file contains raw information on the potential ecosystem (dis)services provided by species. See more information in 'Data' section.
 
@@ -50,8 +50,14 @@ In this file, we organize the information into a multilayer object. This allows 
 
 ***
 ## 3_Biomass.r
-In this file, we assign biomass to species using databases and literature.
+In this file, we assign biomass to species using databases and literature. List of databases and literature used is detailed in the Appendix S1.
 
+### Inputs
+`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
+
+
+### Outputs
+`Data/biomass.csv`: 
 
 
 ***
