@@ -3,7 +3,7 @@ This project includes data from Norwood farm project (Pocock et al (2012), https
 ## Raw Data
 The raw data consists of three files:
 
-* "Data/PLANT_HABITAT3.csv": this file contains information on plant abundances in each habitat. The file format:
+* `Data/Raw_data/PLANT_HABITAT3.csv`: this file contains information on plant abundances in each habitat. The file format:
 
 
 | lower                  | C   | CSF | GM  | LP  | LU | MH  | NH  | NL | PP  | RG  | ST | W   |
@@ -16,7 +16,7 @@ The raw data consists of three files:
 | 01PLANT.Bluebell       | 0   | 0   | 0   | 0   | 0  | 8   | 0   | 0  | 0   | 0   | 0  | 16  |
 
 
-* "Data/nore2.csv": this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
+* `Data/Raw_datanore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
 
 | lower                  | upper                      | fortotals | habitat | round |
 |------------------------|----------------------------|-----------|---------|-------|
@@ -25,7 +25,7 @@ The raw data consists of three files:
 | 01PLANT.Sow-thistle sp | 02FV.Sphaerophoria scripta | 747.57433 | C       | 16    |
 | 01PLANT.Sow-thistle sp | 02FV.Helophilus pendulus   | 747.57433 | C       | 16    |
 
-* "Data/service_edgelist.csv": this file contains unprocessed information on the potential ecosystem (dis)services provided by species. The file format:
+* `Data/Raw_data/service_edgelist.csv`: this file contains unprocessed information on the potential ecosystem (dis)services provided by species. The file format:
 
 | lower                    | upper           | weight |
 |--------------------------|-----------------|--------|
