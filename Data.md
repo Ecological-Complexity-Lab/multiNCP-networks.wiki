@@ -1,4 +1,4 @@
-This project includes data from Norwood farm project (Pocock et al (2012), https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.14007#jpe14007-bib-0042). The data contains information on species and their interaction in different habitats. 
+This project includes data from Norwood farm project (Pocock et al (2012), https://doi.org/10.5061/dryad.3s36r118). The data contains information on species and their interaction in different habitats. 
 
 ## Raw Data
 The raw data consists of three files:
