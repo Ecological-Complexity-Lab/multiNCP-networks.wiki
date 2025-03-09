@@ -1,7 +1,7 @@
 This project includes data from Norwood farm project (Pocock et al (2012), https://doi.org/10.5061/dryad.3s36r118). The data contains information on species and their interaction in different habitats. 
 
 ## Raw Data
-The raw data consists of three files:
+The raw data consists of four files:
 
 * `Data/Raw_data/PLANT_HABITAT3.csv`: this file contains information on plant abundances in each habitat. The file format:
 
@@ -42,4 +42,19 @@ The raw data consists of three files:
 | 02FV.Anaspis pulicaria   | Pollination     | 1      |
 | 02FV.Andrena dorsata     | Pollination     | 1      |
 | 02FV.Andrena minutula    | Pollination     | 1      |
+
+
+* `Data/Raw_data/habitatarea.csv`: contains information on the area of each habitat. The file format:
+
+| HabitatCode | HabitatDescription                        | Area_2007 | Area_2008 |
+|------------|-----------------------------------------|----------|----------|
+| C          | Cereal - spring-sown barley, lucerne    | 33       | 59.8     |
+| SF         | Spring fallow                           | 5.7      | 0        |
+| GM         | Grass margin around arable field       | 5.5      | 0.2      |
+| LP         | Ley pasture (established)              | 48.2     | 14.3     |
+
+
+
+
+
 
