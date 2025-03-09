@@ -61,3 +61,25 @@ In this file, we assign biomass to species using information from databases and 
 
 
 ***
+
+# R (Main):
+All these files are involved in the main analysis and output visualization. 
+
+## 4_Land use change.r
+
+### Description
+In this file, we simulate land conversion from extensive organic to intensive non-organic crop production, estimating the provision of ecosystem services and the proportion retained after conversion.
+
+### Inputs
+`Data/species_abundances.csv`: the processed data output from 1_Abundances.r script.
+
+`Data/Raw_Data/habitatarea.csv`: contains information on the area of each habitat.
+
+`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
+
+### Outputs
+`Data/species_abundances.csv`: the species' abundance per habitat.
+
+`Data/elist_nore.csv`: a list of interactions between species in each habitat.
+
+`Data/nodes.csv`: a list of species in the farm.
