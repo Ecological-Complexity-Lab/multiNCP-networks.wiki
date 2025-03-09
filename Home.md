@@ -78,8 +78,11 @@ In this file, we simulate land conversion from extensive organic to intensive no
 `Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
 
 ### Outputs
-`Data/species_abundances.csv`: the species' abundance per habitat.
+`Data/Land_use_rat_state_nodes_CP_intense.csv`: contains information on species' abundance and taxon in each land management scenario.
 
-`Data/elist_nore.csv`: a list of interactions between species in each habitat.
+`Data/Land_use_rat_edgelist_weighted_CP_intense.csv`: a list of interactions between species in each land management scenario.
 
-`Data/nodes.csv`: a list of species in the farm.
+`Data/Land_use_rat_dir_weighted_CP_intense.csv`: contains information on the direct provision of ecosystem services for each land management scenario.
+
+`Data/Land_use_ind_weighted_CP_intense.csv`: contains information on the indirect effects on ecosystem services for each land management scenario.
+
