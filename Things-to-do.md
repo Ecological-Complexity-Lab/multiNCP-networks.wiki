@@ -20,6 +20,4 @@ Think about:
 
 - Check analysis in land use.
 
-- Move habitat area to Raw data folder (and change the script to call it)
-
 - Remove empirical file.
