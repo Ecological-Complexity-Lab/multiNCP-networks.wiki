@@ -89,7 +89,7 @@ In this file, we simulate land conversion from extensive organic to intensive no
 ## 6_Sps_indirect_contribution.r
 
 ### Description
-In this file, we estimate the indirect contribution of species to ecosystem service (ES) provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
+In this file, we estimate the indirect contribution of species to ecosystem service provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
 
 ### Inputs
 `Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
