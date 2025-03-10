@@ -65,7 +65,7 @@ In this file, we assign biomass to species using information from databases and 
 # R (Main):
 All these files are involved in the main analysis and output visualization. 
 
-## 4_Land use change.r
+## 4_Land_conversion_simulation.r
 
 ### Description
 In this file, we simulate land conversion from extensive organic to intensive non-organic crop production, estimating the provision of ecosystem services and the proportion retained after conversion.
