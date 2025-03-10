@@ -8,9 +8,9 @@ Raw data:
 
 - Clean code branch:
 
-Done: Abunandce, biomass, multi_object, land use change.
+Done: Abunandce, biomass, multi_object, land use change, short path.
 
-To do: null model, short path, graphs.
+To do: null model, graphs, function.
 
 Think about: 
 
