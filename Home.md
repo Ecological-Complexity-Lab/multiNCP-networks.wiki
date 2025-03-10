@@ -82,7 +82,21 @@ In this file, we simulate land conversion from extensive organic to intensive no
 
 `Data/Land_use_edgelist.csv`: a list of interactions between species in each land management scenario.
 
-`DData/Land_use_dir_ES.csv`: contains information on the direct provision of ecosystem services for each land management scenario.
+`Data/Land_use_dir_ES.csv`: contains information on the direct provision of ecosystem services for each land management scenario.
 
 `Data/Land_use_ind_ES.csv`: contains information on the indirect effects on ecosystem services for each land management scenario.
+
+## 6_Sps_indirect_contribution.r
+
+### Description
+In this file, we estimate the indirect contribution of species to ecosystem service (ES) provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
+
+### Inputs
+`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
+
+`Data/Land_use_edgelist.csv`: the processed data output from 4_Land_conversion_simulation.r script.
+
+### Outputs
+`Data/Land_use_shortpath.csv`: contains information on species' shortest path to ES-provider species.
+
 
