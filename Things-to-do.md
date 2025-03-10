@@ -16,8 +16,4 @@ Think about:
 
 - Specify Intermediate files in land use change. Don't specify them in the wiki but in the script.
 
-- Change names files in land use change (wiki) according to the new version.
-
 - Check analysis in land use.
-
-- Remove empirical file.
