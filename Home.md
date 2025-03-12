@@ -4,7 +4,7 @@ Feeding a growing human population while preventing biodiversity loss is a major
 # Folder breakdown:
 * R - All used code.
 * Data - Every notable output saved as a csv.
-* Graphs- Every graph created as a part of this project.
+* Graphs - Every graph created as a part of this project.
 
 # R (utility):
 ## functions
