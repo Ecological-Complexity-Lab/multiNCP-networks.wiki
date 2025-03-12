@@ -3,7 +3,7 @@ Feeding a growing human population while preventing biodiversity loss is a major
 
 # Folder breakdown:
 * R - All used code.
-* Data - Every notable output saved as a csv.
+* Data - The folder contains notable outputs saved as CSV files, raw data used in the project (stored in the Raw_data folder), and information extracted from repositories and used in the project (stored in the Repositories folder)
 * Graphs - Every graph created as a part of this project.
 
 # R (utility):
