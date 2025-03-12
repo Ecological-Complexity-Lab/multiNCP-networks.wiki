@@ -77,6 +77,8 @@ In this file, we simulate land conversion from extensive organic to intensive no
 
 `Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
 
+`Data/biomass.csv`: the processed data output from 3_Biomass.r script.
+
 ### Outputs
 `Data/Land_use_state_nodes.csv`: contains information on species' abundance and taxon in each land management scenario.
 
@@ -85,6 +87,32 @@ In this file, we simulate land conversion from extensive organic to intensive no
 `Data/Land_use_dir_ES.csv`: contains information on the direct provision of ecosystem services for each land management scenario.
 
 `Data/Land_use_ind_ES.csv`: contains information on the indirect effects on ecosystem services for each land management scenario.
+
+## 5_Null_model.r
+
+### Description
+In this file, we develop a null model where the same number of species are removed during land conversion as in the original simulation, but randomly. This scrip also includes the calculation of Z-scores.
+
+### Inputs
+`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
+
+`Data/species_abundances.csv`: the processed data output from 1_Abundances.r script.
+
+`Data/Raw_Data/habitatarea.csv`: contains information on the area of each habitat.
+
+`Data/biomass.csv`: the processed data output from 3_Biomass.r script.
+
+`Data/Land_use_state_nodes.csv`: the processed data output from 4_Land_conversion_simulation.r script.
+
+`Data/Land_use_edgelist.csv`: the processed data output from 4_Land_conversion_simulation.r script.
+ 
+### Outputs
+`Data/state_node_sim_CP.csv`: contains information on species' abundance and taxon in each land management scenario in the empirical and randomized networks.
+
+`Data/edge_list_sim_CP.csv`: a list of interactions between species in each land management scenario in the empirical and randomized network.
+
+FALTA LOS DIRECT, INDIRECT AND Z.
+
 
 ## 6_Sps_indirect_contribution.r
 
