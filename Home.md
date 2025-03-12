@@ -111,7 +111,13 @@ In this file, we develop a null model where the same number of species are remov
 
 `Data/edge_list_sim_CP.csv`: a list of interactions between species in each land management scenario in the empirical and randomized network.
 
-FALTA LOS DIRECT, INDIRECT AND Z.
+`Data/state_node_sim_CP.csv`: contains information on species' abundance and taxon in each land management scenario in the empirical and randomized networks.
+
+`Data/z_score_dir_ES_CP.csv`: contains information on Z-scores for the proportion of direct ecosystem retained.
+
+`Data/z_score_amount_ES_CP.csv`: contains information on Z-scores for the relative change in the amount of ecosystem provided.
+
+`Data/z_score_ind_ES_CP.csv`: contains information on Z-scores for the proportion of indirect effects on ecosystem servoces retained.
 
 
 ## 6_Sps_indirect_contribution.r
