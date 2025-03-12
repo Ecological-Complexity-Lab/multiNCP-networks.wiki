@@ -130,4 +130,15 @@ In this file, we estimate the indirect contribution of species to ecosystem serv
 ### Outputs
 `Data/Land_use_shortpath.csv`: contains information on species' shortest path to ES-provider species.
 
+## 7_Graph_networks.r
+
+### Description
+In this file, we created the figures 2 used in the manuscript. 
+
+## 8_Graphs.r
+
+### Description
+In this file, we created the figures 3-6 used in the manuscript. 
+
+
 
