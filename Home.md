@@ -67,7 +67,7 @@ All these files are involved in the main analysis and output visualization.
 ## 4_Land_conversion_simulation.r
 
 ### Description
-In this file, we simulate land conversion from extensive organic to intensive non-organic crop production, estimating the provision of ecosystem services and the proportion retained after conversion.
+In this file, we simulate land conversion from extensive organic to intensive non-organic crop production, estimating the provision of NCPs and the proportion retained after conversion.
 
 ### Inputs
 `Data/species_abundances.csv`: the processed data output from 1_Abundances.r script.
@@ -83,9 +83,9 @@ In this file, we simulate land conversion from extensive organic to intensive no
 
 `Data/Land_use_edgelist.csv`: a list of interactions between species in each land management scenario.
 
-`Data/Land_use_dir_ES.csv`: contains information on the direct provision of ecosystem services for each land management scenario.
+`Data/Land_use_dir_ES.csv`: contains information on the provision of NCP for each land management scenario.
 
-`Data/Land_use_ind_ES.csv`: contains information on the indirect effects on ecosystem services for each land management scenario.
+`Data/Land_use_ind_ES.csv`: contains information on the indirect effects on NCP for each land management scenario.
 
 ## 5_Null_model.r
 
@@ -114,13 +114,13 @@ In this file, we develop a null model where the same number of species are remov
 
 `Data/z_score_amount_ES_CP.csv`: contains information on Z-scores for the relative change in the amount of ecosystem provided.
 
-`Data/z_score_ind_ES_CP.csv`: contains information on Z-scores for the proportion of indirect effects on ecosystem servoces retained.
+`Data/z_score_ind_ES_CP.csv`: contains information on Z-scores for the proportion of indirect effects on NCPs retained.
 
 
 ## 6_Sps_indirect_contribution.r
 
 ### Description
-In this file, we estimate the indirect contribution of species to ecosystem service provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
+In this file, we estimate the indirect contribution of species to NCP provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
 
 ### Inputs
 `Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
