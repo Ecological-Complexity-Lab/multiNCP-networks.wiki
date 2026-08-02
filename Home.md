@@ -2,10 +2,14 @@
 Biodiversity underpins ecosystem processes and services, described in policy terms as nature's contributions to people (NCP). Agricultural land conversion is a leading driver of biodiversity loss, yet how it affects multiple NCPs via direct and cascading indirect effects remains poorly understood. Here, we develop a network-based framework to quantify direct and indirect effects of land conversion on multiple NCPs, using an empirical multi-interaction network from an organic farm in southwest England. Simulating a sequential transition from extensive organic to intensive non-organic management, we assess how species and interaction loss shape seven NCPs. Cascading indirect effects were the primary drivers of NCP change, with indirect losses (97\%) three-fold greater than direct losses (31\%) across the gradient. Effects varied among NCPs: pollination declined by nearly 95\%, while crop production rose by up to 191\%, revealing a trade-off between production and other benefits such as pollination and cultural services. Null model analyses show that NCP losses are driven disproportionately by species identity rather than richness alone. These findings demonstrate that indirect interactions are central to sustaining multifunctional agroecosystems, and that their erosion under land conversion amplifies trade-offs among NCPs, underscoring the need to incorporate community structure into land management strategies.
 
 
-# Folder breakdown:
-* R - All used code.
-* Data - The folder contains notable outputs saved as CSV files, raw data used in the project (stored in the Raw_data folder), and information extracted from repositories and used in the project (stored in the Repositories folder)
-* Graphs - Every graph created as a part of this project.
+ 
+## Repository structure
+```
+├── R/          All code used in the project
+├── Data/       Processed outputs, raw data (Raw_data/), and external repository data (Repositories/)
+└── Graphs/     Every figure produced by the project
+```
+
 
 # R (utility):
 ## functions.R
