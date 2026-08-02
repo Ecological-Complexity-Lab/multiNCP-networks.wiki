@@ -1,7 +1,7 @@
 # Background:
 Biodiversity underpins ecosystem processes and services, described in policy terms as nature's contributions to people (NCP). Agricultural land conversion is a leading driver of biodiversity loss, yet how it affects multiple NCPs via direct and cascading indirect effects remains poorly understood. Here, we develop a network-based framework to quantify direct and indirect effects of land conversion on multiple NCPs, using an empirical multi-interaction network from an organic farm in southwest England. Simulating a sequential transition from extensive organic to intensive non-organic management, we assess how species and interaction loss shape seven NCPs. Cascading indirect effects were the primary drivers of NCP change, with indirect losses (97\%) three-fold greater than direct losses (31\%) across the gradient. Effects varied among NCPs: pollination declined by nearly 95\%, while crop production rose by up to 191\%, revealing a trade-off between production and other benefits such as pollination and cultural services. Null model analyses show that NCP losses are driven disproportionately by species identity rather than richness alone. These findings demonstrate that indirect interactions are central to sustaining multifunctional agroecosystems, and that their erosion under land conversion amplifies trade-offs among NCPs, underscoring the need to incorporate community structure into land management strategies.
 
-
+---
  
 ## 📁 Repository structure
 
@@ -11,13 +11,15 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 └── 🖼️ Graphs/     Every figure produced by the project
 ```
 
+---
 
+## 🧰 Utility
 
-# R (utility):
-## functions.R
-This file of the code contains functions used in more than one analysis. 
-* The functions are organized by their main goal.
-* Before every function there is an explanation of the intention of the function or what it calculates.  
+| Script | What it does |
+|---|---|
+| ⚙️ `functions.R` | Shared functions used across more than one analysis script. Functions are grouped by purpose, each with a short explanation above it. |
+
+---
 
 
 # R (Data Processing):
