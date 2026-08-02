@@ -140,9 +140,4 @@ In this file, we created the figure 2 used in the manuscript.
 ### Description
 In this file, we created the figures 3-5 used in the main manuscript and the supplementary figures. 
 
-## 9_Extra_anaysis.r
-
-### Description
-In this file, we checked whether the proportion of 1st- and 2nd-order effects on NCP provision retained after land conversion follows the same pattern.
-
 
