@@ -133,12 +133,12 @@ In this file, we estimate the indirect contribution of species to NCP provision 
 ## 7_Graph_networks.r
 
 ### Description
-In this file, we created the figures 2 used in the manuscript. 
+In this file, we created the figure 2 used in the manuscript. 
 
 ## 8_Graphs.r
 
 ### Description
-In this file, we created the figures 3-6 used in the manuscript. 
+In this file, we created the figures 3-5 used in the main manuscript and the supplementary figures. 
 
 ## 9_Extra_anaysis.r
 
