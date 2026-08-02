@@ -4,9 +4,12 @@ This project uses data from the Norwood Farm project — Pocock et al. (2012), [
 
 **Jump to:** [🌱 Raw data](#-raw-data) &nbsp;|&nbsp; [📋 All data files at a glance](#-all-data-files-at-a-glance)
 
+---
+
+---
 <br><br>
 
-# 🌱 Raw data
+## 🌱 Raw data
 
 *A closer look at each of the four raw input files, with a preview of what they contain.*
 
@@ -97,7 +100,7 @@ Area of each habitat, in the 2007 and 2008 survey years.
 
 <br>
 
-# 📋 All data files at a glance
+## 📋 All data files at a glance
 
 *A quick-reference table for every file used or produced across the whole pipeline — raw and processed.*
 
