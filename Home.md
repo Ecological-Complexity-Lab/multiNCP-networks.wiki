@@ -3,12 +3,14 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 
 
  
-# Repository structure
+## 📁 Repository structure
+
 ```
-├── R/          All code used in the project
-├── Data/       Processed outputs, raw data (Raw_data/), and external repository data (Repositories/)
-└── Graphs/     Every figure produced by the project
+├── 🧑‍💻 R/          All code used in the project
+├── 📊 Data/       Processed outputs, raw data (Raw_data/), and external repository data (Repositories/)
+└── 🖼️ Graphs/     Every figure produced by the project
 ```
+
 
 
 # R (utility):
