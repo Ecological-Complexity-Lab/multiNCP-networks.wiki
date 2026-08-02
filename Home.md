@@ -27,91 +27,19 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 
 | Script | What it does | 📥 Inputs | 📤 Outputs |
 |---|---|---|---|
-| `1_Abundances.R` | Estimates species abundances and builds the species and interaction lists from raw field data. | • `Raw_data/PLANT_HABITAT3.csv` — plant abundances per habitat<br>• `Raw_data/nore2.csv` — species interactions & upper-trophic-group abundances per habitat/month | • `species_abundances.csv`<br>• `elist_nore.csv`<br>• `nodes.csv` |
-| `2_Multi_object.R` | Organizes everything into a multilayer network object: nodes, layers (habitats), interactions, and species-per-habitat. | • `elist_nore.csv`, `nodes.csv` ⬅️ *from step 1*<br>• `Raw_data/service_edgelist.csv` — NCP/disservice links per species | • `Norwood_farm.RData` 🕸️ — the multilayer object (nodes, layers, interactions, state_nodes) |
-| `3_Biomass.R` | Assigns biomass to species using databases and literature (see Appendix S1 for sources). | • `Norwood_farm.RData` ⬅️ *from step 2* | • `biomass.csv` |
+| `1_Abundances.R` | Estimates species abundances and builds the species and interaction lists from raw field data. | `Raw_data/PLANT_HABITAT3.csv`<br>`Raw_data/nore2.csv` | `species_abundances.csv`<br>`elist_nore.csv`<br>`nodes.csv` |
+| `2_Multi_object.R` | Organizes everything into a multilayer network object: nodes, layers (habitats), interactions, and species-per-habitat. | `elist_nore.csv`<br>`nodes.csv`<br>`Raw_data/service_edgelist.csv` | `Norwood_farm.RData` |
+| `3_Biomass.R` | Assigns biomass to species using databases and literature (see Appendix S1 for sources). | `Norwood_farm.RData` | `biomass.csv` |
+---
 
 ---
 
-***
+## 📈 Main analysis
 
-# R (Main):
-All these files are involved in the main analysis and output visualization. 
-
-## 4_Land_conversion_simulation.r
-
-### Description
-In this file, we simulate land conversion from extensive organic to intensive non-organic crop production, estimating the provision of NCPs and the proportion retained after conversion.
-
-### Inputs
-`Data/species_abundances.csv`: the processed data output from 1_Abundances.r script.
-
-`Data/Raw_Data/habitatarea.csv`: contains information on the area of each habitat.
-
-`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
-
-`Data/biomass.csv`: the processed data output from 3_Biomass.r script.
-
-### Outputs
-`Data/Land_use_state_nodes.csv`: contains information on species' abundance and taxon in each land management scenario.
-
-`Data/Land_use_edgelist.csv`: a list of interactions between species in each land management scenario.
-
-`Data/Land_use_dir_ES.csv`: contains information on the provision of NCP for each land management scenario.
-
-`Data/Land_use_ind_ES.csv`: contains information on the indirect effects on NCP for each land management scenario.
-
-## 5_Null_model.r
-
-### Description
-In this file, we develop a null model where the same number of species are removed during land conversion as in the original simulation, but randomly. This scrip also includes the calculation of Z-scores.
-
-### Inputs
-`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
-
-`Data/species_abundances.csv`: the processed data output from 1_Abundances.r script.
-
-`Data/Raw_Data/habitatarea.csv`: contains information on the area of each habitat.
-
-`Data/biomass.csv`: the processed data output from 3_Biomass.r script.
-
-`Data/Land_use_state_nodes.csv`: the processed data output from 4_Land_conversion_simulation.r script.
-
-`Data/Land_use_edgelist.csv`: the processed data output from 4_Land_conversion_simulation.r script.
- 
-### Outputs
-`Data/state_node_sim_CP.csv`: contains information on species' abundance and taxon in each land management scenario in the empirical and randomized networks.
-
-`Data/edge_list_sim_CP.csv`: a list of interactions between species in each land management scenario in the empirical and randomized network.
-
-`Data/z_score_dir_ES_CP.csv`: contains information on Z-scores for the proportion of direct ecosystem retained.
-
-`Data/z_score_amount_ES_CP.csv`: contains information on Z-scores for the relative change in the amount of ecosystem provided.
-
-`Data/z_score_ind_ES_CP.csv`: contains information on Z-scores for the proportion of indirect effects on NCPs retained.
-
-
-## 6_Sps_indirect_contribution.r
-
-### Description
-In this file, we estimate the indirect contribution of species to NCP provision in each land management and test how land conversion affect it. This script also includes the analysis of core species.
-
-### Inputs
-`Data/Norwood_farm.RData`: the processed data output from 2_Multi_object.r script.
-
-`Data/Land_use_edgelist.csv`: the processed data output from 4_Land_conversion_simulation.r script.
-
-### Outputs
-`Data/Land_use_shortpath.csv`: contains information on species' shortest path to ES-provider species.
-
-## 7_Graph_networks.r
-
-### Description
-In this file, we created the figure 2 used in the manuscript. 
-
-## 8_Graphs.r
-
-### Description
-In this file, we created the figures 3-5 used in the main manuscript and the supplementary figures. 
-
-
+| Script | What it does | 📥 Inputs | 📤 Outputs |
+|---|---|---|---|
+| `4_Land_conversion_simulation.R` | Simulates land conversion from extensive organic to intensive non-organic management, and estimates NCP provision + proportion retained. | `species_abundances.csv`<br>`Norwood_farm.RData`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv` | `Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv`<br>`Land_use_dir_ES_M1_M2.csv`<br>`Land_use_ind_ES_M1_M2.csv` |
+| `5_Null_model.R` | Builds a null model that removes the same number of species as the real simulation, but at random, and calculates Z-scores against it. | `Norwood_farm.RData`<br>`species_abundances.csv`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv`<br>`Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv` | `state_node_sim_CP.csv`<br>`edge_list_sim_CP.csv`<br>`z_score_dir_ES_CP_M1_M2_A2.csv`<br>`z_score_amount_ES_CP_M1_M2_A2.csv`<br>`z_score_ind_ES_CP_M1_M2_A2.csv` |
+| `6_Sps_indirect_contribution.R` | Estimates each species' indirect contribution to NCP provision per scenario, and tests how land conversion affects it. | `Norwood_farm.RData`<br>`Land_use_edgelist_M1_M2.csv` | `Land_use_shortpath_M1_M2.csv` |
+| `7_Graph_networks.R` | Produces **Figure 2:** network plots for the E, M, and IN management scenarios. | `Norwood_farm.RData`<br>`Land_use_edgelist_M1_M2.csv` | Network plot PDFs in `Graphs/` |
+| `8_Graphs.R` | Produces **Figures 3–5** and the supplementary figures. | `Land_use_dir_ES_M1_M2.csv`<br>`Land_use_ind_ES_M1_M2.csv`<br>`Land_use_state_nodes_M1_M2.csv`<br>`Land_use_shortpath_M1_M2.csv`<br>`z_score_dir_ES_CP_M1_M2_A2.csv`<br>`z_score_amount_ES_CP_M1_M2_A2.csv`<br>`z_score_ind_ES_CP_M1_M2_A2.csv`<br>`Norwood_farm.RData` | Figure PDFs in `Graphs/` |
