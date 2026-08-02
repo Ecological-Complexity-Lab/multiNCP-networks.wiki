@@ -30,7 +30,7 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 | `1_Abundances.R` | Estimates species abundances and builds the species and interaction lists from raw field data. | `Raw_data/PLANT_HABITAT3.csv`<br>`Raw_data/nore2.csv` | `species_abundances.csv`<br>`elist_nore.csv`<br>`nodes.csv` |
 | `2_Multi_object.R` | Organizes everything into a multilayer network object: nodes, layers (habitats), interactions, and species-per-habitat. | `elist_nore.csv`<br>`nodes.csv`<br>`Raw_data/service_edgelist.csv` | `Norwood_farm.RData` |
 | `3_Biomass.R` | Assigns biomass to species using databases and literature (see Appendix S1 for sources). | `Norwood_farm.RData` | `biomass.csv` |
----
+
 
 ---
 
