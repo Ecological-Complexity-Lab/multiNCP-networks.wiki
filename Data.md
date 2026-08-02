@@ -7,7 +7,7 @@ This project uses data from the Norwood Farm project — Pocock et al. (2012), [
 ---
 
 ---
-<br><br>
+<br>
 
 ## 🌱 Raw data
 
@@ -92,7 +92,6 @@ Area of each habitat, in the 2007 and 2008 survey years.
 
 </details>
 
-<br><br>
 
 ---
 
