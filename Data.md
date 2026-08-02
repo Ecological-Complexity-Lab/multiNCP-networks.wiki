@@ -1,10 +1,22 @@
-This project includes data from Norwood farm project (Pocock et al (2012), https://doi.org/10.5061/dryad.3s36r118). The data contains information on species and their interaction in different habitats. 
+#  📚 Data
 
-## Raw Data
-The raw data consists of four files:
+This project uses data from the Norwood Farm project — Pocock et al. (2012), [doi.org/10.5061/dryad.3s36r118](https://doi.org/10.5061/dryad.3s36r118). The data describes species and their interactions across the farm's different habitats.
 
-* `Data/Raw_data/PLANT_HABITAT3.csv`: this file contains information on plant abundances in each habitat. The file format:
+**Jump to:** [🌱 Raw data](#-raw-data) &nbsp;|&nbsp; [📋 All data files at a glance](#-all-data-files-at-a-glance)
 
+<br><br>
+
+# 🌱 Raw data
+
+*A closer look at each of the four raw input files, with a preview of what they contain.*
+
+The raw data consists of four files, stored in `Data/Raw_data/`:
+
+### `PLANT_HABITAT3.csv`
+Plant abundances recorded in each habitat.
+
+<details>
+<summary>📄 Preview file format</summary>
 
 | lower                  | C   | CSF | GM  | LP  | LU | MH  | NH  | NL | PP  | RG  | ST | W   |
 |------------------------|-----|-----|-----|-----|----|-----|-----|----|-----|-----|----|-----|
@@ -15,8 +27,15 @@ The raw data consists of four files:
 | 01PLANT.Blackthorn     | 110 | 0   | 110 | 110 | 0  | 220 | 110 | 0  | 0   | 110 | 0  | 110 |
 | 01PLANT.Bluebell       | 0   | 0   | 0   | 0   | 0  | 8   | 0   | 0  | 0   | 0   | 0  | 16  |
 
+</details>
 
-* `Data/Raw_data/nore2.csv`: this file contains information on the interaction between species, abundances of the upper trophic group in each habitat and month (scaled up to the area of transect). The file format:
+---
+
+### `nore2.csv`
+Interactions between species, plus abundances of the upper trophic group in each habitat and month (scaled up to the area of the transect).
+
+<details>
+<summary>📄 Preview file format</summary>
 
 | lower                  | upper                      | fortotals | habitat | round |
 |------------------------|----------------------------|-----------|---------|-------|
@@ -25,7 +44,15 @@ The raw data consists of four files:
 | 01PLANT.Sow-thistle sp | 02FV.Sphaerophoria scripta | 747.57433 | C       | 16    |
 | 01PLANT.Sow-thistle sp | 02FV.Helophilus pendulus   | 747.57433 | C       | 16    |
 
-* `Data/Raw_data/service_edgelist.csv`: this file contains raw information on the potential ecosystem (dis)services provided by species. The file format:
+</details>
+
+---
+
+### `service_edgelist.csv`
+Which species provide which potential NCP or disservice.
+
+<details>
+<summary>📄 Preview file format</summary>
 
 | lower                    | upper           | weight |
 |--------------------------|-----------------|--------|
@@ -43,18 +70,64 @@ The raw data consists of four files:
 | 02FV.Andrena dorsata     | Pollination     | 1      |
 | 02FV.Andrena minutula    | Pollination     | 1      |
 
+</details>
 
-* `Data/Raw_data/habitatarea.csv`: contains information on the area of each habitat. The file format:
+---
 
-| HabitatCode | HabitatDescription                        | Area_2007 | Area_2008 |
-|------------|-----------------------------------------|----------|----------|
-| C          | Cereal - spring-sown barley, lucerne    | 33       | 59.8     |
-| SF         | Spring fallow                           | 5.7      | 0        |
-| GM         | Grass margin around arable field       | 5.5      | 0.2      |
-| LP         | Ley pasture (established)              | 48.2     | 14.3     |
+### `habitatarea.csv`
+Area of each habitat, in the 2007 and 2008 survey years.
 
+<details>
+<summary>📄 Preview file format</summary>
 
+| HabitatCode | HabitatDescription                   | Area_2007 | Area_2008 |
+|-------------|---------------------------------------|-----------|-----------|
+| C           | Cereal – spring-sown barley, lucerne  | 33        | 59.8      |
+| SF          | Spring fallow                         | 5.7       | 0         |
+| GM          | Grass margin around arable field      | 5.5       | 0.2       |
+| LP          | Ley pasture (established)             | 48.2      | 14.3      |
 
+</details>
 
+<br><br>
 
+---
 
+---
+
+<br>
+
+# 📋 All data files at a glance
+
+*A quick-reference table for every file used or produced across the whole pipeline — raw and processed.*
+
+### 🌱 Raw data (`Data/Raw_data/`)
+
+| File | Contains |
+|---|---|
+| `PLANT_HABITAT3.csv` | Plant abundances recorded in each habitat. |
+| `nore2.csv` | Interactions between species, plus abundances of the upper trophic group in each habitat and month (scaled to transect area). |
+| `service_edgelist.csv` | Which species provide which potential NCP or disservice. |
+| `habitatarea.csv` | Area of each habitat (2007 and 2008 survey years). |
+
+### ⚙️ Processed data (`Data/`)
+
+| File | Contains |
+|---|---|
+| `species_abundances.csv` | Species abundance per habitat. |
+| `elist_nore.csv` | List of species interactions in each habitat. |
+| `nodes.csv` | List of species in the farm. |
+| `Norwood_farm.RData` | The multilayer network object: species list (`nodes`), habitat list (`layers`), interaction lists (`extended`, `extended_ids`), and species-per-habitat list (`state_nodes`). |
+| `biomass.csv` | Species list with assigned biomass (body mass, g). |
+| `Land_use_state_nodes_M1_M2.csv` | Species abundance and taxon, for every land management scenario. |
+| `Land_use_edgelist_M1_M2.csv` | Species interactions, for every land management scenario. |
+| `Land_use_dir_ES_M1_M2.csv` | Direct NCP provision per species, for every land management scenario. |
+| `Land_use_ind_1hop_M1_M2.csv` | *(Intermediate)* First-order (1-hop) indirect effects on NCP. |
+| `Land_use_ind_2hop_M1_M2.csv` | *(Intermediate)* Second-order (2-hop) indirect effects on NCP. |
+| `Land_use_ind_ES_M1_M2.csv` | Combined 1st + 2nd order indirect effects on NCP, for every land management scenario. |
+| `state_node_sim_CP.csv` | Species abundance/taxon per scenario, in both the empirical and randomized (null model) networks. |
+| `edge_list_sim_CP.csv` | Species interactions per scenario, in both the empirical and randomized (null model) networks. |
+| `z_score_dir_ES_CP_M1_M2_A2.csv` | Z-scores for the proportion of direct NCP retained, vs. the null model. |
+| `z_score_amount_ES_CP_M1_M2_A2.csv` | Z-scores for the relative change in the amount of NCP provided, vs. the null model. |
+| `z_score_ind_ES_CP_M1_M2_A2.csv` | Z-scores for the proportion of indirect effects on NCP retained, vs. the null model. |
+| `Land_use_shortpath_M1_M2.csv` | Each species' shortest path to NCP-provider species, per scenario. |
