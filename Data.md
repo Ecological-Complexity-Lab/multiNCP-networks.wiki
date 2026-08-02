@@ -122,8 +122,8 @@ Area of each habitat, in the 2007 and 2008 survey years.
 | `Land_use_state_nodes_M1_M2.csv` | Species abundance and taxon, for every land management scenario. |
 | `Land_use_edgelist_M1_M2.csv` | Species interactions, for every land management scenario. |
 | `Land_use_dir_ES_M1_M2.csv` | Direct NCP provision per species, for every land management scenario. |
-| `Land_use_ind_1hop_M1_M2.csv` | *(Intermediate)* First-order (1-hop) indirect effects on NCP. |
-| `Land_use_ind_2hop_M1_M2.csv` | *(Intermediate)* Second-order (2-hop) indirect effects on NCP. |
+| `Land_use_ind_1hop_M1_M2.csv` |  First-order (1-hop) indirect effects on NCP. *(Intermediate)* |
+| `Land_use_ind_2hop_M1_M2.csv` |  Second-order (2-hop) indirect effects on NCP. *(Intermediate)* |
 | `Land_use_ind_ES_M1_M2.csv` | Combined 1st + 2nd order indirect effects on NCP, for every land management scenario. |
 | `state_node_sim_CP.csv` | Species abundance/taxon per scenario, in both the empirical and randomized (null model) networks. |
 | `edge_list_sim_CP.csv` | Species interactions per scenario, in both the empirical and randomized (null model) networks. |
