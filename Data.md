@@ -116,9 +116,9 @@ Area of each habitat, in the 2007 and 2008 survey years.
 
 | File | Contains |
 |---|---|
-| `BirdFuncDat.txt` | Bird body mass data (Wilman et al. 2014), used to assign biomass to seed-feeding birds. |
-| `MamFuncDat.txt` | Mammal body mass data (Wilman et al. 2014), used to assign biomass to seed-feeding rodents. |
-| `bodysizes_2008.txt` | Aphid and parasitoid body mass data (Brose et al. 2005). |
+| `BirdFuncDat.txt` | Bird body mass data (Wilman et al. 2016), used to assign biomass to seed-feeding birds. |
+| `MamFuncDat.txt` | Mammal body mass data (Wilman et al. 2016), used to assign biomass to seed-feeding rodents. |
+| `bodysizes_2008.txt` | Body mass data (Brose et al. 2005), used to assign biomass to aphids, aphid parasitoids, leaf-miner parasitoids, insect seed-feeder parasitoids, and seed-feeding insects. |
 | `Orford_et_al_2015.csv` | Pollen-transport records, used to identify which flower visitors act as pollinators. |
 | `DoPI.csv` | Hymenoptera pollen-transport records (DoPI database), used for the same purpose. |
 | `coleoptera.xlsx` | Body mass data for beetles and other flower-visiting species. |
