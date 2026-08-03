@@ -140,8 +140,6 @@ Area of each habitat, in the 2007 and 2008 survey years.
 | `Land_use_ind_1hop_M1_M2.csv` |  First-order (1-hop) indirect effects on NCP. *(Intermediate)* |
 | `Land_use_ind_2hop_M1_M2.csv` |  Second-order (2-hop) indirect effects on NCP. *(Intermediate)* |
 | `Land_use_ind_ES_M1_M2.csv` | Combined 1st + 2nd order indirect effects on NCP, for every land management scenario. |
-| `state_node_sim_CP_M1_M2_A2.csv` | Species abundance/taxon per scenario, in both the empirical and randomized (null model) networks. |
-| `edge_list_sim_CP_M1_M2_A2.csv` | Species interactions per scenario, in both the empirical and randomized (null model) networks. |
 | `z_score_dir_ES_CP_M1_M2_A2.csv` | Z-scores for the proportion of direct NCP retained, vs. the null model. |
 | `z_score_amount_ES_CP_M1_M2_A2.csv` | Z-scores for the relative change in the amount of NCP provided, vs. the null model. |
 | `z_score_ind_ES_CP_M1_M2_A2.csv` | Z-scores for the proportion of indirect effects on NCP retained, vs. the null model. |
