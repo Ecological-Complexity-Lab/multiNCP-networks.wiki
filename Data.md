@@ -146,3 +146,29 @@ Area of each habitat, in the 2007 and 2008 survey years.
 | `z_score_amount_ES_CP_M1_M2_A2.csv` | Z-scores for the relative change in the amount of NCP provided, vs. the null model. |
 | `z_score_ind_ES_CP_M1_M2_A2.csv` | Z-scores for the proportion of indirect effects on NCP retained, vs. the null model. |
 | `Land_use_shortpath_M1_M2.csv` | Each species' shortest path to NCP-provider species, per scenario. |
+| `SE_sim_CP_M1_M2_A2.csv` | 500 randomized edge lists, SE scenario (null model). |
+| `SE_sim_state_node_CP_M1_M2_A2.csv` | 500 randomized state-node lists, SE scenario (null model). |
+| `M_sim_CP_M1_M2_A2.csv` | 500 randomized edge lists, M scenario (null model). |
+| `M_sim_state_node_CP_M1_M2_A2.csv` | 500 randomized state-node lists, M scenario (null model). |
+| `SI_sim_CP_M1_M2_A2.csv` | 500 randomized edge lists, SI scenario (null model). |
+| `SI_sim_state_node_CP_M1_M2_A2.csv` | 500 randomized state-node lists, SI scenario (null model). |
+| `I_sim_CP_M1_M2_A2.csv` | 500 randomized edge lists, I scenario (null model). |
+| `I_sim_state_node_CP_M1_M2_A2.csv` | 500 randomized state-node lists, I scenario (null model). |
+| `IM_sim_CP_M1_M2_A2.csv` | 500 randomized edge lists, IN scenario, after the weed-filtering rule (null model). |
+| `IM_sim_state_node_CP_M1_M2_A2.csv` | 500 randomized state-node lists, IN scenario (null model). |
+| `sps_removed_SE_CP_M1_M2_A2.csv` | Species randomly removed per iteration, SE scenario, with degree (null model). |
+| `sps_removed_M_CP_M1_M2_A2.csv` | Species randomly removed per iteration, M scenario (null model). |
+| `sps_removed_SI_CP_M1_M2_A2.csv` | Species randomly removed per iteration, SI scenario (null model). |
+| `sps_removed_I_CP_M1_M2_A2.csv` | Species randomly removed per iteration, I scenario (null model). |
+| `sps_removed_IM_CP_M1_M2_A2.csv` | Species removed by the deterministic weed-filtering rule, IN scenario (null model). |
+| `sps_removed_sim_CP_M1_M2_A2.csv` | All species-removed files above, combined into one. |
+| `shuff_hab_WD_RG_CP_M1_M2_A2.csv` | 500 randomized WD/RG habitats, SE scenario (null model). *(too heavy to upload)* |
+| `shuff_hab_M_CP_M1_M2_A2.csv` | 500 randomized habitats, SE + M scenarios combined (null model). *(too heavy to upload)* |
+| `shuff_hab_SI_CP_M1_M2_A2.csv` | 500 randomized habitats, SE + M + SI scenarios combined (null model). *(too heavy to upload)* |
+| `shuff_hab_I_CP_M1_M2_A2.csv` | 500 randomized habitats, SE + M + SI + I scenarios combined (null model). *(too heavy to upload)* |
+| `edge_list_sim_CP_M1_M2_A2.csv` | All scenarios' randomized edge lists combined, plus the empirical network (null model). |
+| `state_node_sim_CP_M1_M2_A2.csv` | All scenarios' randomized state-node lists combined, plus the empirical network (null model). |
+| `direct_ES_sim_CP_M1_M2_A2.csv` | Direct NCP provision per species, for every randomized network (null model). |
+| `ind_1hop_sim_CP_M1_M2_A2.csv` | First-order (1-hop) indirect effects on NCP, for every randomized network (null model). *(too heavy to upload)* |
+| `ind_2hop_sim_CP_M1_M2_A2_SE.csv` / `_M` / `_SI` / `_I` / `_IN` | Second-order (2-hop) indirect effects on NCP, one file per scenario (null model). *(too heavy to upload)* |
+| `Indirect_ES_sim_CP_M1_M2_A2.csv` | Combined 1st + 2nd order indirect effects on NCP, across all 500 randomized networks and all scenarios (null model). *(too heavy to upload)* |
