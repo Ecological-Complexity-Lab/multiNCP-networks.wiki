@@ -131,6 +131,7 @@ Area of each habitat, in the 2007 and 2008 survey years.
 | `species_abundances.csv` | Species abundance per habitat. |
 | `elist_nore.csv` | List of species interactions in each habitat. |
 | `nodes.csv` | List of species in the farm. |
+| `pollinators_sp.csv` | List of flower-visiting species confirmed to transport pollen, used to distinguish pollinators from non-pollinators. |
 | `Norwood_farm.RData` | The multilayer network object: species list (`nodes`), habitat list (`layers`), interaction lists (`extended`, `extended_ids`), and species-per-habitat list (`state_nodes`). |
 | `biomass.csv` | Species list with assigned biomass (body mass, g). |
 | `Land_use_state_nodes_M1_M2.csv` | Species abundance and taxon, for every land management scenario. |
