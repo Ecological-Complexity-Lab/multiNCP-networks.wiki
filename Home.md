@@ -27,9 +27,9 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 
 | Script | What it does | 📥 Inputs | 📤 Outputs |
 |---|---|---|---|
-| `1_Abundances.R` | Estimates species abundances and builds the species and interaction lists from raw field data. | `Raw_data/PLANT_HABITAT3.csv`<br>`Raw_data/nore2.csv` | `species_abundances.csv`<br>`elist_nore.csv`<br>`nodes.csv` <br>`pollinators_sp.csv` |
-| `2_Multi_object.R` | Organizes everything into a multilayer network object: nodes, layers (habitats), interactions, and species-per-habitat. | `elist_nore.csv`<br>`nodes.csv`<br>`Raw_data/service_edgelist.csv` | `Norwood_farm.RData` |
-| `3_Biomass.R` | Assigns biomass to species using databases and literature (see Appendix S1 for sources). | `Norwood_farm.RData` | `biomass.csv` |
+| `1_Abundances.R` | Estimates species abundances and builds the species and interaction lists from raw field data. | `Raw_data/PLANT_HABITAT3.csv`<br>`Raw_data/nore2.csv`<br>`Repositories/Orford_et_al_2015.csv`<br>`Repositories/DoPI.csv` | `species_abundances.csv`<br>`elist_nore.csv`<br>`nodes.csv`<br>`pollinators_sp.csv` |
+| `2_Multi_object.R` | Organizes everything into a multilayer network object: nodes, layers (habitats), interactions, and species-per-habitat. | `elist_nore.csv`<br>`nodes.csv`<br>`pollinators_sp.csv`<br>`Raw_data/service_edgelist.csv` | `Norwood_farm.RData` |
+| `3_Biomass.R` | Assigns biomass to species using databases and literature (see Appendix S1 for sources). | `Norwood_farm.RData`<br>`Raw_data/nore2.csv`<br>`Repositories/BirdFuncDat.txt`<br>`Repositories/MamFuncDat.txt`<br>`Repositories/bodysizes_2008.txt`<br>`Repositories/coleoptera.xlsx` | `biomass.csv` |
 
 
 ---
@@ -39,7 +39,7 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 | Script | What it does | 📥 Inputs | 📤 Outputs |
 |---|---|---|---|
 | `4_Land_conversion_simulation.R` | Simulates land conversion from extensive organic to intensive non-organic management, and estimates NCP provision + proportion retained. | `species_abundances.csv`<br>`Norwood_farm.RData`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv` | `Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv`<br>`Land_use_dir_ES_M1_M2.csv`<br>`Land_use_ind_ES_M1_M2.csv` |
-| `5_Null_model.R` | Builds a null model that removes the same number of species as the real simulation, but at random, and calculates Z-scores against it. | `Norwood_farm.RData`<br>`species_abundances.csv`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv`<br>`Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv` | `state_node_sim_CP.csv`<br>`edge_list_sim_CP.csv`<br>`z_score_dir_ES_CP_M1_M2_A2.csv`<br>`z_score_amount_ES_CP_M1_M2_A2.csv`<br>`z_score_ind_ES_CP_M1_M2_A2.csv` |
+| `5_Null_model.R` | Builds a null model that removes the same number of species as the real simulation, but at random, and calculates Z-scores against it. | `Norwood_farm.RData`<br>`species_abundances.csv`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv`<br>`Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv` | `state_node_sim_CP_M1_M2_A2.csv`<br>`edge_list_sim_CP_M1_M2_A2.csv`<br>`z_score_dir_ES_CP_M1_M2_A2.csv`<br>`z_score_amount_ES_CP_M1_M2_A2.csv`<br>`z_score_ind_ES_CP_M1_M2_A2.csv` |
 | `6_Sps_indirect_contribution.R` | Estimates each species' indirect contribution to NCP provision per scenario, and tests how land conversion affects it. | `Norwood_farm.RData`<br>`Land_use_edgelist_M1_M2.csv` | `Land_use_shortpath_M1_M2.csv` |
 | `7_Graph_networks.R` | Produces **Figure 2:** network plots for the E, M, and IN management scenarios. | `Norwood_farm.RData`<br>`Land_use_edgelist_M1_M2.csv` | Network plot PDFs in `Graphs/` |
 | `8_Graphs.R` | Produces **Figures 3–5** and the supplementary figures. | `Land_use_dir_ES_M1_M2.csv`<br>`Land_use_ind_ES_M1_M2.csv`<br>`Land_use_state_nodes_M1_M2.csv`<br>`Land_use_shortpath_M1_M2.csv`<br>`z_score_dir_ES_CP_M1_M2_A2.csv`<br>`z_score_amount_ES_CP_M1_M2_A2.csv`<br>`z_score_ind_ES_CP_M1_M2_A2.csv`<br>`Norwood_farm.RData` | Figure PDFs in `Graphs/` |
