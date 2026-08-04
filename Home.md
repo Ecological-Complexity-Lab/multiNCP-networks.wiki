@@ -36,6 +36,8 @@ Biodiversity underpins ecosystem processes and services, described in policy ter
 
 ## 📈 Main analysis
 
+*Outputs listed below are the main files only — see the [Data](https://github.com/Ecological-Complexity-Lab/Norwood_farm/wiki/Data) for the complete list, including intermediate files.*
+
 | Script | What it does | 📥 Inputs | 📤 Outputs |
 |---|---|---|---|
 | `4_Land_conversion_simulation.R` | Simulates land conversion from extensive organic to intensive non-organic management, and estimates NCP provision + proportion retained. | `species_abundances.csv`<br>`Norwood_farm.RData`<br>`biomass.csv`<br>`Raw_data/habitatarea.csv` | `Land_use_state_nodes_M1_M2.csv`<br>`Land_use_edgelist_M1_M2.csv`<br>`Land_use_dir_ES_M1_M2.csv`<br>`Land_use_ind_ES_M1_M2.csv` |
